@@ -1,0 +1,185 @@
+Script started on 2026-06-13 20:59:12+07:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="117" LINES="32"]
+[?2004h]0;titiswidiyawati@Widya03: ~/tugas_manajemen_data[01;32mtitiswidiyawati@Widya03[00m:[01;34m~/tugas_manajemen_data[00m$ echo "========================================="
+echo "TUGAS 1 - ISI FILE DAFTAR USER"
+echo "========================================="
+cat daftar_user.txt
+
+echo ""
+echo "========================================="
+echo "TUGAS 1 - HASIL CREATE USER"
+echo "========================================="
+sudo ./create_users.sh
+
+echo ""
+echo "========================================="
+echo "TUGAS 2 - ISI DISK 50MB"
+echo "========================================="
+ls -la /mnt/dataku_titis/
+
+echo ""
+echo "========================================="
+[7mecho "TUGAS 2 - HASIL BACKUP"[27m
+[7mecho "========================================="[27m
+[7mls -lah /backup/[27m
+
+[7mecho ""[27m
+[7mecho "========================================="[27m
+[7mecho "TUGAS 2 - CRON JOB (JADWAL BACKUP)"[27m
+[7mecho "========================================="[27m
+[7msudo crontab -l[27m
+
+[7mecho ""[27m
+[7mecho "========================================="[27m
+[7mecho "TUGAS 2 - RESTORE BACKUP (ISI FILE)"[27m
+[7mecho "========================================="[27m[7mcat ~/test_restore/mnt/dataku_titis/data_titis.txt[27m[7mecho ""[27m[7mecho "========================================="[27m[7mecho "TUGAS 3 - CEK SPACE HDD"[27m[7mecho "========================================="[27m[7m./check_disk_space.sh[27m[7mecho ""[27m[7mecho "========================================="[27m[7mecho "TUGAS 3 - LOG SPACE HDD"[27m[7mecho "========================================="[27m[7mcat ~/tugas_manajemen_data/disk_report.log[27m[7mecho ""[27m[7mecho "========================================="[27m[7mecho "SELESAI!"[27m[7mecho "========================================="[27m[A[A[A[A[A[A[A[A[A[A[A[A[Aecho "TUGAS 2 - HASIL BACKUP"
+echo "========================================="
+ls -lah /backup/
+
+echo ""
+echo "========================================="
+echo "TUGAS 2 - CRON JOB (JADWAL BACKUP)"
+echo "========================================="
+sudo crontab -l
+
+echo ""
+echo "========================================="
+echo "TUGAS 2 - RESTORE BACKUP (ISI FILE)"
+echo "========================================="cat ~/test_restore/mnt/dataku_titis/data_titis.txtecho ""echo "========================================="echo "TUGAS 3 - CEK SPACE HDD"echo "========================================="./check_disk_space.shecho ""echo "========================================="echo "TUGAS 3 - LOG SPACE HDD"echo "========================================="cat ~/tugas_manajemen_data/disk_report.logecho ""echo "========================================="echo "SELESAI!"echo "========================================="
+[?2004l=========================================
+TUGAS 1 - ISI FILE DAFTAR USER
+=========================================
+titiswidiyawati
+aisah_nur_hatami
+naura_nur_arofah
+meidinha
+afzaal_wiryamanta
+
+=========================================
+TUGAS 1 - HASIL CREATE USER
+=========================================
+[sudo] password for titiswidiyawati: 
+=========================================
+PROSES PEMBUATAN USER OTOMATIS
+Titis Widiyawati - 3325600087
+=========================================
+⚠️ User titiswidiyawati sudah ada
+⚠️ User aisah_nur_hatami sudah ada
+⚠️ User naura_nur_arofah sudah ada
+⚠️ User meidinha sudah ada
+⚠️ User afzaal_wiryamanta sudah ada
+
+=========================================
+VERIFIKASI USER:
+=========================================
+✓ titiswidiyawati
+✓ aisah_nur_hatami
+✓ naura_nur_arofah
+✓ meidinha
+✓ afzaal_wiryamanta
+
+=========================================
+TUGAS 2 - ISI DISK 50MB
+=========================================
+total 20
+drwxr-xr-x 3 root root 4096 Jun 13 19:13 [0m[01;34m.[0m
+drwxr-xr-x 7 root root 4096 Jun 13 19:11 [01;34m..[0m
+drwxr-xr-x 2 root root 4096 Jun 13 19:13 [01;34mdaftar_mahasiswa[0m
+-rw-r--r-- 1 root root   59 Jun 13 19:13 data_titis.txt
+-rw-r--r-- 1 root root   42 Jun 13 19:13 data_tugas.txt
+
+=========================================
+TUGAS 2 - HASIL BACKUP
+=========================================
+total 24K
+drwxr-xr-x  2 root root 4.0K Jun 13 19:15 [0m[01;34m.[0m
+drwxr-xr-x 25 root root 4.0K Jun 13 19:15 [01;34m..[0m
+-rw-r--r--  1 root root  366 Jun 13 19:15 [01;31mbackup_titis_20260613_191511.tar.gz[0m
+-rw-r--r--  1 root root  366 Jun 13 19:15 [01;31mbackup_titis_20260613_191520.tar.gz[0m
+-rw-r--r--  1 root root  366 Jun 13 19:15 [01;31mbackup_titis_20260613_191523.tar.gz[0m
+-rw-r--r--  1 root root  366 Jun 13 19:15 [01;31mbackup_titis_20260613_191525.tar.gz[0m
+
+=========================================
+TUGAS 2 - CRON JOB (JADWAL BACKUP)
+=========================================
+# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+# Backup Titis Widiyawati - setiap tanggal 9 jam 11:30
+30 11 9 * * /home/titiswidiyawati/tugas_manajemen_data/backup_script.sh
+
+# Backup Titis Widiyawati - setiap hari Kamis jam 11:50
+50 11 * * 4 /home/titiswidiyawati/tugas_manajemen_data/backup_script.sh
+
+=========================================
+TUGAS 2 - RESTORE BACKUP (ISI FILE)
+=========================================
+Data milik Titis Widiyawati - Sat Jun 13 19:13:15 WIB 2026
+
+=========================================
+TUGAS 3 - CEK SPACE HDD
+=========================================
+[H[2J[3J=========================================
+LAPORAN STATUS DISK HDD
+Titis Widiyawati - 3325600087
+=========================================
+
+Waktu: Sat Jun 13 20:59:52 WIB 2026
+
+--- INFORMASI DISK ---
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         232G  146G   86G  63% /usr/lib/wsl/drivers
+/dev/sdd       1007G  4.8G  951G   1% /
+none            3.9G  104K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  2.7M  3.9G   1% /init
+none            3.9G  572K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   76K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   76K  3.9G   1% /mnt/wslg/doc
+C:\             232G  146G   86G  63% /mnt/c
+D:\             245G  102M  245G   1% /mnt/d
+tmpfs           781M  8.0K  781M   1% /run/user/1000
+
+--- NOTIFIKASI SPACE ---
+✅ Space HDD anda tinggal 99%
+
+TERPAKAI: 1% | TERSISA: 99%
+=========================================
+Log tersimpan di: /home/titiswidiyawati/tugas_manajemen_data/disk_report.log
+
+=========================================
+TUGAS 3 - LOG SPACE HDD
+=========================================
+[Sat Jun 13 19:57:05 WIB 2026] Space HDD tersisa: 99% (Terpakai: 1%)
+[Sat Jun 13 20:59:52 WIB 2026] Space HDD tersisa: 99% (Terpakai: 1%)
+
+=========================================
+SELESAI!
+=========================================
+[?2004h]0;titiswidiyawati@Widya03: ~/tugas_manajemen_data[01;32mtitiswidiyawati@Widya03[00m:[01;34m~/tugas_manajemen_data[00m$ [7mexit[27mexit
+[?2004lexit
+
+Script done on 2026-06-13 21:00:07+07:00 [COMMAND_EXIT_CODE="0"]
